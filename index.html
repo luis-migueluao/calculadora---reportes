@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora de Cuota Mensual + Reportes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>Calculadora de Cuota Mensual</h2>
+
+  <label>Nombre:</label>
+  <input type="text" id="nombre">
+
+  <label>Préstamo ($):</label>
+  <input type="number" id="prestamo">
+
+  <label>Meses:</label>
+  <input type="number" id="meses">
+
+  <label>Interés anual (%):</label>
+  <input type="number" step="0.01" id="interes">
+
+  <button onclick="calcularCuota()">Calcular</button>
+  <button onclick="mostrarDatos()">Mostrar todos los datos</button>
+
+  <textarea id="resultado" readonly></textarea>
+
+  <div class="reportes">
+    <h3>Reportes</h3>
+    <button onclick="sumatoriaCuotas()">a) Sumatoria de cada cuota</button>
+    <button onclick="cuotasMayores300k()">b) Cuotas > 300000</button>
+    <button onclick="prestamosMenor1anio()">c) Préstamos < 12 meses</button>
+    <button onclick="prestamoMayor5M()">d) Primer préstamo > 5000000</button>
+    <button onclick="interesMenor2()">e) Primer interés < 2%</button>
+    <button onclick="incrementarCuotas()">f) Incrementar cuotas en 90000</button>
+    <button onclick="disminuirPrestamos()">g) Disminuir préstamos en 90000</button>
+    <button onclick="soloCuotas()">h) Solo cuotas</button>
+  </div>
+
+  <textarea id="reportes" readonly></textarea>
+
+  <script src="script.js"></script>
+</body>
+</html>
